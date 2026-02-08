@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating decorations -->
+    <div class="hearts">
+        <span class="heart">❤️</span>
+        <span class="heart">💕</span>
+        <span class="heart">💖</span>
+        <span class="heart">💗</span>
+        <span class="flower">🌹</span>
+        <span class="flower">🌺</span>
+        <span class="flower">🌸</span>
+        <span class="flower">🌼</span>
+    </div>
+
+    <!-- Main content -->
+    <div class="container">
+        <div class="content">
+            <h1 class="question">Will you be my<br><span class="name">Valentine</span> <span class="name-special">Jarnaz</span>?</h1>
+            
+            <div class="decorations">
+                <span class="emoji">💐</span>
+                <span class="emoji">🌹</span>
+                <span class="emoji">💐</span>
+            </div>
+
+            <div class="buttons">
+                <button class="yes-btn" onclick="handleYes()">YES! 💕</button>
+                <button class="no-btn" onmouseover="moveButton(this)">NO</button>
+            </div>
+
+            <div id="message" class="message"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
